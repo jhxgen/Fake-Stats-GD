@@ -208,7 +208,7 @@ La ubicación de la carpeta de mods depende del sistema operativo y de la instal
 1. Clona el repositorio:
 
    ```powershell
-   git clone <URL-DEL-REPOSITORIO>
+   git clone https://github.com/jhxgen/Fake-Stats-GD
    ```
 
 2. Entra en la carpeta del proyecto:
